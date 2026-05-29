@@ -603,6 +603,16 @@ export default function App() {
         {/* Brand */}
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <img src={AG_LOGO_B64} alt="Air Guardian Inc." style={{ height: 44, width: "auto", flexShrink: 0, display: "block" }} />
+          <div style={{ lineHeight: 1.2 }}>
+            <div style={{ fontSize: isMobile ? 13 : 17, fontWeight: 800, color: "#fff", letterSpacing: "0.03em" }}>
+              Psychro Pro
+            </div>
+            {!isMobile && (
+              <div style={{ fontSize: 9, color: "rgba(255,255,255,0.65)", letterSpacing: "0.14em", marginTop: 1 }}>
+                RESTORATION & CHART · I-P · SEA LEVEL · v1.0
+              </div>
+            )}
+          </div>
         </div>
         {/* Nav tabs */}
         <div style={{ display: "flex", gap: 4, marginLeft: isMobile ? 8 : 16 }}>
